@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://m2mmgmt.github.io/m2mmgmt/sitemap.xml
